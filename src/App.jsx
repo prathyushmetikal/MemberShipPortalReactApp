@@ -1,6 +1,7 @@
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Login from "./pages/Login";
 import AdminPanel from "./pages/AdminPanel";
+import GroupManagement from "./pages/GroupManagement";
 import SendMessage from "./SendMessage";
 import EventsDashboard from "./pages/EventsDashboard";
 import ProtectedRoute from "./components/ProtectedRoute";
@@ -42,6 +43,7 @@ function App() {
             }
           >
             <Route path="/admin" element={<AdminPanel />} />
+            <Route path="/admin/groups" element={<GroupManagement />} />
           </Route>
 
         </Routes>
